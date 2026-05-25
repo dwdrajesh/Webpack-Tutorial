@@ -149,6 +149,9 @@ body {
 ### Phase 6: Verify Setup
 
 ```bash
+
+# Install
+npm install  
 # Build the project
 npm run build
 
